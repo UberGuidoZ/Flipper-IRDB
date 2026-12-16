@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+# 
+name: Power
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1814 1710 923 853 565
+# 
+name: Mute
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1785 1763 925 851 591
+# 
+name: +Vol_Up
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1812 1709 924 851 566
+# 
+name: -Vol_Dn
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1812 1709 925 851 565
+# 
+name: Menu
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1812 1709 924 851 566
+# 
+name: UP
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1812 1739 922 851 566
+# 
+name: DOWN
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1787 1764 924 851 565
+# 
+name: OK(Select)
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1786 1764 924 850 594
+# 
+name: Display
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1786 1737 897 877 620
+# 
+name: Mem
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1814 1737 924 851 565
+# 
+name: Jump
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1785 1737 923 850 566
+# 
+name: Search
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1811 1739 895 880 566
