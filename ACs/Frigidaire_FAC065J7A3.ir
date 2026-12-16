@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+# 
+name: Power
+type: parsed
+protocol: NECext
+address: FF 01 00 00
+command: FF FF 00 00
+# 
+name: Energy_Saver
+type: parsed
+protocol: NECext
+address: FF 01 00 00
+command: FF FF 00 00
+# 
+name: Fan_Only
+type: parsed
+protocol: NECext
+address: FF 01 00 00
+command: FF FF 00 00
+# 
+name: Auto_Fan
+type: parsed
+protocol: NECext
+address: FF 01 00 00
+command: FF FF 00 00
+# 
+name: Timer
+type: parsed
+protocol: NECext
+address: FF 01 00 00
+command: FF FF 00 00
+# 
+name: -Temp_Time-
+type: parsed
+protocol: NECext
+address: FF 01 00 00
+command: FF FF 00 00
+# 
+name: +Temp_Time+
+type: parsed
+protocol: NECext
+address: FF 01 00 00
+command: FF FF 00 00
+# 
+name: Cool
+type: parsed
+protocol: NECext
+address: FF 01 00 00
+command: FF FF 00 00
+# 
+name: Low
+type: parsed
+protocol: NECext
+address: FF 01 00 00
+command: FF FF 00 00
+# 
+name: Medium
+type: parsed
+protocol: NECext
+address: FF 01 00 00
+command: FF FF 00 00
+# 
+name: High
+type: parsed
+protocol: NECext
+address: FF 01 00 00
+command: FF FF 00 00
