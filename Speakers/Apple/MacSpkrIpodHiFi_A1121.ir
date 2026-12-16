@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+# 
+name: +Vol_Up
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0A E3 00 00
+# 
+name: -Vol_Dn
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0C E3 00 00
+# 
+name: Ch_Next
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 06 E3 00 00
+# 
+name: Ch_Prev
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 09 E3 00 00
+# 
+name: Play_Pause
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 05 E3 00 00
+# 
+name: Menu
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 03 E3 00 00
